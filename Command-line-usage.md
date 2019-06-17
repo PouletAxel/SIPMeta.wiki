@@ -4,6 +4,9 @@ _For the help menu: java -jar SIPMeta.jar -h_
 
 SIPMeta Version 1 run with java 8
 
+
+More information for the command line mode [here](https://github.com/PouletAxel/SIPMeta/wiki/Explanations-of-Parameters)
+
 #### Usage:
 
 `simple <loopsFile> <RawData> <script> <sMetaPlot> <sImg> [options]`
