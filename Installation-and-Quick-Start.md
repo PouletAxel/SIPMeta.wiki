@@ -45,4 +45,10 @@ security settings to enable the download.
 
 More information for the command line mode [here](https://github.com/PouletAxel/SIPMeta/wiki/Command-line-usage)
 
-## GUI usage
+## GUI usage for SIP output
+
+GUI usage info [here](https://github.com/PouletAxel/SIPMeta/wiki/GUI-usage-for-input-from-SIP-format)
+
+## GUI usage for .hic file
+
+GUI usage info [here](https://github.com/PouletAxel/SIPMeta/wiki/GUI-usage-for-input-from-.hic-format)
