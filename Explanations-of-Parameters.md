@@ -1,25 +1,27 @@
-simple vs subtraction
-Simple creates average plots using one dataset. Subtraction specifies that that average plots of the
-difference between two datasets should be calculated.
-Loops file
-The loops file is tab delimited txt file and should be at least 6 columns: Anchor1_chromosome Anchor1_start
-Anchor1_end Anchor2_chromosome Anchor2_start Anchor2_end. Chromosome names should match the SIP
-input files or the names in the .hic file if using that option. The name of the loops file should end in .txt.
-SIP or .hic inputs:
-The program’s default is to run using data output by SIP. However, uses can specify to use a .hic file.
-If using SIP specify the directory with the output of each chromosome for the RawData. Else RawData will be
-the .hic file. In this case you must also specify the path to Juicer Tools, a chromosome size file listing the
-chromosomes in your .hic file, and an output directory for data that will be dumped using Juicer Tools. Note:
-This output directory with the dumped files and be used if rerunning SIPMeta with different parameters or on
-a different loops file. Alternatively, users can create their own SIP-like input files with the following format:
-chr1
- chr2
- value
- distance normalized value
-560000
- 565000
- 1499.2633
- 5.84271154556146
+### simple vs substraction
+
+**Simple** creates average plots using **one dataset**. 
+**Subtraction** specifies that average plots of the **difference between two datasets** should be calculated.
+
+### Loops file
+
+The **loops file** is tab delimited txt file and should be at **least 6 columns**:
+
+`Anchor1_chromosome Anchor1_start Anchor1_end Anchor2_chromosome Anchor2_start Anchor2_end`.
+
+**Chromosome names** should match the **SIP input files** or the **names in the .hic file** if using that option. The name of the loops file should end in .txt.
+
+### SIP or .hic inputs
+
+The program’s default is to run using data output by SIP. However, uses can specify to use a .hic file. If using SIP specify the directory with the output of each chromosome for the RawData. Else RawData will be the .hic file. In this case you must also specify the path to Juicer Tools, a chromosome size file listing the chromosomes in your .hic file, and an output directory for data that will be dumped using Juicer Tools. 
+
+_Note: This output directory with the dumped files and be used if rerunning SIPMeta with different parameters or on
+a different loops file. Alternatively, users can create their own SIP-like input files with the following format:_
+
+`chr1 chr2 value distanceNormalizedValue`
+
+`560000 565000 1499.26335.84271154556146`
+
 If generating your own processed files, divide the chromosome into small chunks (10 Mb) with all the chunks
 in each chromosome placed in a directory with the chromosome name. Each chromosome should have its
 own directory with multiple files corresponding to each chunk. The file name recognized by SIPMeta requires
