@@ -15,9 +15,9 @@ The **loops file** is tab delimited txt file and should be at **least 6 columns*
 
 ### SIP or .hic inputs
 
-The program’s default is to run using data output by SIP. However, uses can specify to use a .hic file. If using SIP specify the directory with the output of each chromosome for the RawData. Else RawData will be the .hic file. In this case you must also specify the path to Juicer Tools, a chromosome size file listing the chromosomes in your .hic file, and an output directory for data that will be dumped using Juicer Tools. 
+The program’s default is to run using data output by SIP. However, uses can specify to use a .hic file created by [Juicer](https://github.com/aidenlab/juicer) instead. If using SIP files, specify the directory with the output of each chromosome for the RawData. If using a .hic file, RawData will be this .hic file. When using .hic files, you must also specify the path to [Juicer Tools](https://github.com/aidenlab/juicer/wiki/Download), a chromosome size file listing the chromosomes in your .hic file, and an output directory for data that will be dumped using Juicer Tools. 
 
-_Note: This output directory with the dumped files and be used if rerunning SIPMeta with different parameters or on
+_Note: This output directory with the dumped files and can be used as the RawData input if rerunning SIPMeta with different parameters or with
 a different loops file. Alternatively, users can create their own SIP-like input files with the following format:_
 
 `chr1 chr2 value distanceNormalizedValue`
@@ -29,14 +29,14 @@ If generating your own processed files, divide the chromosome into small chunks 
 The program will run for each chromosome specified in the loops file.
 
 ### -sMetaPlot
-The number of rows / columns desired in the output matrix.
+The number of rows / columns desired in the output matrix. In other words, how many pixels to display in the metaplot.
 
 ### -sImg
 Sizes of the submatrices produced by SIP or the number of bins to walk in each dumping step by Juicer
-Tools.
+Tools. A parameter set to -sImg 2000 at 5 kb resolution will produce 10 Mb chunks. Note that the resolution is automatically assigned by the resolution found in the input loop file.
 
 ### -norm
-The normalization scheme to use. We recommend Knight-Ruiz (KR / balanced) from juicer. Must be present in the .hic file. Only used when dumping from a .hic file.
+The normalization scheme to use. We recommend Knight-Ruiz (KR / balanced) from juicer. However, it must be present in the .hic file. This parameter is only used when dumping from a .hic file.
 
 ### -resMax
 Specify whether or not to use the largest resolution found in the loops file. Default = TRUE.
@@ -45,7 +45,7 @@ Specify whether or not to use the largest resolution found in the loops file. De
 Specifies which matplotlib color range to use.
 
 ### -z
-Set this option to create separate Z-scores for each ring in the bullseye plot. Will also provide an ADA score.
+Set this option to create separate Z-scores for each ring in the bullseye plot. Will also provide an Aggregate Domain Analysis (ADA) score which is based on the number of positive z-scores in the bottom right quadrant vs the other quadrants.
 
 ### -t
 Specifies a threshold of distance normalized values as extremes. Default is -1 so there is no threshold.
@@ -54,13 +54,13 @@ Specifies a threshold of distance normalized values as extremes. Default is -1 s
 Prefix to append to output files.
 
 ### -s
-If set, the bullseye transformation is performed but the edges will be trimmed to create a square plot with Manhattan distances.
+If set, the bullseye transformation is performed but the edges will be trimmed to create a square plot. This plot will contain the Manhattan distance correction in a square shape.
 
 ### -min
-Lower value in color scale. Default is the minimum value in the average matrix.
+Lowest value in the heatmap color scale. Default is the minimum value in the average matrix.
 
 ### -max
-Highest value in color scale. Default is the maximum value in the average matrix.
+Highest value in the heatmap color scale. Default is the maximum value in the average matrix.
 
 ### -cpu
 The number of CPUs to use.
@@ -76,4 +76,4 @@ Manhattan distance.)
 _APA.tab (text file with the value of the center, corner, and APA score)
 _matrix.tab (average matrix fed into bullseye.py)
 
-_Note: The _matrix.tab file can be used as input to bullseye.py to quickly create new images with different color schemes or color scales or to perform z-Score normalization of each ring and obtain ADA scores (see image on the right). If starting with a .hic files, a folder with the dumped data corresponding to distance normalized values for each chunk of every chromosome will also be created._
+_Note: **The _matrix.tab file can be used as input to bullseye.py to quickly create new images with different color schemes or color scales or to perform z-Score normalization of each ring and obtain ADA scores. Use python3 bullseye.py --help for more information.** If starting with a .hic file, a folder with the dumped data corresponding to distance normalized values for each chunk of every chromosome will also be created._
