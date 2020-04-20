@@ -26,13 +26,14 @@ security settings to enable the download.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2-D data to summarize over the loops. Either:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. The output folder of SIP
+2. Download the dependencies which will be used within SIP later:
+    * **a. juicer toolbox:** A program used to dump the data from the .hic file is available here:(https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. A Juicer .hic file. Requires:
+    * **b. cooler and cooltols:** if you want use SIP with .mcool file you have to install cooler (https://github.com/mirnylab/cooler)  (version >= 0.8.6) and cooltools (https://github.com/mirnylab/cooltools) (version >= 0.3.0). **But those dependencies are not necessary if you are only running SIP with .hic file.** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. Juicer Tools: A program used to dump the data from the .hic file is available here: (https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
+    * c. **Chromosome size file:** with each chromosome. The format is each line tab-delimited with:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Chromosome size file with each chromosome. The format is each line tab-delimited with: chrName size
-
+> `chrName   size`
 ## Command line usage
 
 `simple <loopsFile> <RawData> <script> <sMetaPlot> <sImg> [options]`
