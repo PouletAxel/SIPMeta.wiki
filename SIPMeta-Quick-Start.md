@@ -26,6 +26,7 @@ security settings to enable the download.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2-D data to summarize over the loops. Either:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. The output folder of SIP
+
 2. Download the dependencies which will be used within SIP later:
     * **a. juicer toolbox:** A program used to dump the data from the .hic file is available here:(https://github.com/aidenlab/juicer/wiki/Download), (Durand et al., 2016).
 
