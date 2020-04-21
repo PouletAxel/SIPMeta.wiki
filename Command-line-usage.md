@@ -7,19 +7,19 @@ SIPMeta run with java 8
 More information for the command line mode [here](https://github.com/PouletAxel/SIPMeta/wiki/Explanations-of-Parameters)
 
 ### Usage:
-1. with SIP output
+* with SIP output
 
 `java -jar SIPMeta.jar simple  <loopsFile> <RawData> <script> <sMetaPlot> <sImg> [options]`
 
 `java -jar SIPMeta.jar subtraction <loopsFile> <RawData1> <RawData2> <script> <sMetaPlot> <sImg> [options]`
 
-1. with .hic file
+* with .hic file
 
 `java -jar SIPMeta.jar hic simple  <loopsFile> <hicFile1> <outdir> <chrSizeFile> <JuicerBoxTools.jar> <script>  <sMetaPlot> <sImg> [options]`
 
 `java -jar SIPMeta.jar hic subtraction <loopsFile> <hicFile1> <hicFile2> <outdir1> <outdir2> <chrSizeFile>  <JuicerBoxTools.jar> <script> <sMetaPlot> <sImg> [options]`      
 
-1. with .mcool file
+* with .mcool file
 		
 `java -jar SIPMeta.jar cool simple  <loopsFile> <hicFile1> <outdir> <chrSizeFile> <cooler> <cooltools> <script> <sMetaPlot> <sImg> [options]`
 		
