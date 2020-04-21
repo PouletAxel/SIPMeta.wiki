@@ -8,7 +8,7 @@ SIPMeta is a tool to create both normal and bullseye transformed average metaplo
 1. Download the latest SIPMeta jar file (https://github.com/PouletAxel/SIPMeta/releases) with java 8
 available on the server or computer. Because this is a jar file, MAC users may have to change the default
 security settings to enable the download.
-2. Download the dependencies which will be used within SIPMeta later:
+1. Download the dependencies which will be used within SIPMeta later:
    1. The bullseye.py script also located at [here](https://github.com/PouletAxel/SIPMeta/releases).bullseye.py requires python 3. Additionally, the following python packages are required:
       1. matplotlib (`pip install matplotlib`)
       1. numpy (`pip install numpy`)
