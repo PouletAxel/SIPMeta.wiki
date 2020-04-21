@@ -38,8 +38,8 @@ Tools. A parameter set to -sImg 2000 at 5 kb resolution will produce 10 Mb chunk
 ### -norm
 The normalization scheme to use. We recommend Knight-Ruiz (KR / balanced) from juicer. However, it must be present in the .hic file. This parameter is only used when dumping from a .hic file.
 
-### -resMax
-Specify whether or not to use the largest resolution found in the loops file. Default = TRUE.
+### -res
+Resolution in bp (default 5000 bp)
 
 ### -c
 Specifies which matplotlib color range to use.
