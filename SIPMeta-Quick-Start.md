@@ -47,11 +47,12 @@ MetaSIP run with java 8
 
 More information for the command line mode [here](https://github.com/PouletAxel/SIPMeta/wiki/Command-line-usage)
 
-## GUI usage for SIP output
+## GUI usage
 
-GUI usage info [here](https://github.com/PouletAxel/SIPMeta/wiki/GUI-usage-for-input-from-SIP-format)
+#### Launch GUI 
 
-## GUI usage for .hic file
+To launch the GUI : `java -jar SIP_HiC.jar` without any options. 
+Alternately, you should be able to just double-click on the jar file if java file is configured correctly.
 
 GUI usage info [here](https://github.com/PouletAxel/SIPMeta/wiki/GUI-usage-for-input-from-.hic-format)
 
