@@ -19,7 +19,6 @@ security settings to enable the download.
    1. **cooler and cooltols:** if you want use SIP with .mcool file you have to install cooler (https://github.com/mirnylab/cooler)  (version >= 0.8.6) and cooltools (https://github.com/mirnylab/cooltools) (version >= 0.3.0). **But those dependencies are not necessary if you are only running SIP with .hic file.** 
 
     *   **Chromosome size file:** with each chromosome. The format is each line tab-delimited with:
-
 > `chrName   size`
 
 ## Command line usage
